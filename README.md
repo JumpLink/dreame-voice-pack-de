@@ -48,10 +48,20 @@ Einrichten per SSH (Root-Zugang wie beim Rooten):
 scp robot/kichersauger-shuffle.sh root@<roboter>:/data/
 ssh root@<roboter>
 chmod +x /data/kichersauger-shuffle.sh
-# beim Booten starten (die Datei legt die Valetudo-Installation an):
+# beim Booten starten (die Datei bringt die DustBuilder-Firmware mit):
 echo '/data/kichersauger-shuffle.sh >/dev/null 2>&1 &' >> /data/_root_postboot.sh
 # und gleich jetzt starten:
 /data/kichersauger-shuffle.sh >/dev/null 2>&1 &
+```
+
+Kein SSH-Schlüssel mehr da, aber das Root-Passwort? Dann hilft `ssh-copy-id`, allerdings nur bis
+zum nächsten Neustart: `$HOME` ist auf dem Roboter `/tmp`, und beim Booten kopiert
+`/etc/rc.d/dropbear.sh` die Schlüssel aus `/mnt/misc/authorized_keys` nach `/tmp/.ssh/`. Damit der
+Schlüssel bleibt, gehört er dorthin:
+
+```sh
+ssh-copy-id root@<roboter>
+ssh root@<roboter> 'tail -n 1 /tmp/.ssh/authorized_keys >> /mnt/misc/authorized_keys'
 ```
 
 Anderer Sprachcode oder anderer Takt: `kichersauger-shuffle.sh /data/personalized_voice/<CODE> <sekunden>`.
