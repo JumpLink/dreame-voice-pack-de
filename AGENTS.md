@@ -10,5 +10,8 @@ addresses, no API keys, nothing about the household.
 - `audio/` holds the raw ElevenLabs takes, `ogg/` + `voice.tar.gz` + `HASH.txt` + `SIZE.txt` are
   built by `scripts/build.sh`. Rebuild and commit all of them together, or the hash in Valetudo
   stops matching.
-- Generation goes through the ElevenLabs MCP (voice "Dreame Z10 Pro 2") or `scripts/generate.sh`;
-  save each take as `audio/<id>.mp3`.
+- A repeated id in `sayings.txt` is a variant: first line `audio/<id>.mp3`, then `<id>-2.mp3`,
+  `<id>-3.mp3`. `build.sh` also ships the first take as `<id>-1.ogg` so
+  `robot/kichersauger-shuffle.sh` can rotate `<id>.ogg` among them (only while the robot drives).
+- Generation goes through the ElevenLabs MCP (voice "Dreame Z10 Pro 2", model `eleven_v4`, one take
+  per line) or `scripts/generate.sh`.

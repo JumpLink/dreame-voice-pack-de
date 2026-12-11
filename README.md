@@ -6,10 +6,11 @@ runter, wenn man ihn hochhebt. Die Hinweise bleiben dabei verständlich: Wenn ei
 er auch, welche.
 
 Die Stimme ist eine eigene Comic-Stimme, erstellt und gesprochen mit
-[ElevenLabs](https://elevenlabs.io) (Modell v3 mit Audio-Tags wie `[giggles]` oder `[snores]`).
+[ElevenLabs](https://elevenlabs.io) (Modell v4 mit Audio-Tags wie `[giggles]` oder `[snores]`).
 
-> **Stand:** Die Texte sind fertig, die Audiodateien folgen. Bis dahin fehlen `voice.tar.gz`,
-> `HASH.txt` und `SIZE.txt`.
+Für die häufigsten Anlässe (Start, fertig, hochgehoben, steckt fest, laden …) gibt es je drei
+verschiedene Sprüche. Damit sie abwechseln, braucht es ein kleines Skript auf dem Roboter, siehe
+[Abwechslung](#abwechslung). Ohne das Skript spricht er immer den ersten Spruch.
 
 Getestet mit dem **Dreame Z10 Pro**. Andere Dreame-Modelle nutzen dieselben Dateinummern
 (L10 Pro, W10, D9 …) und sollten ebenso funktionieren; die Ansagen für Wischstationen sind
@@ -32,6 +33,29 @@ kopieren:
 scp ogg/*.ogg root@<roboter>:/data/personalized_voice/KICHER/
 ```
 
+## Abwechslung
+
+Die Firmware spielt immer `<nummer>.ogg`. Bei Anlässen mit mehreren Sprüchen liegen zusätzlich
+`<nummer>-1.ogg`, `<nummer>-2.ogg` und `<nummer>-3.ogg` im Paket.
+[`robot/kichersauger-shuffle.sh`](robot/kichersauger-shuffle.sh) lässt `<nummer>.ogg` alle fünf
+Minuten auf eine zufällige Variante zeigen, aber nur, solange der Roboter unterwegs ist (Valetudo
+meldet `cleaning`, `returning`, `moving` oder `manual_control`). In der Station bleibt alles, wie es
+ist. Das Skript tauscht nur einen Symlink und schreibt dabei so gut wie nichts auf den Flash.
+
+Einrichten per SSH (Root-Zugang wie beim Rooten):
+
+```sh
+scp robot/kichersauger-shuffle.sh root@<roboter>:/data/
+ssh root@<roboter>
+chmod +x /data/kichersauger-shuffle.sh
+# beim Booten starten (die Datei legt die Valetudo-Installation an):
+echo '/data/kichersauger-shuffle.sh >/dev/null 2>&1 &' >> /data/_root_postboot.sh
+# und gleich jetzt starten:
+/data/kichersauger-shuffle.sh >/dev/null 2>&1 &
+```
+
+Anderer Sprachcode oder anderer Takt: `kichersauger-shuffle.sh /data/personalized_voice/<CODE> <sekunden>`.
+
 ## Was er sagt
 
 Alle Texte stehen in [`sayings.txt`](sayings.txt): Dateinummer, wofür der Roboter sie abspielt, und
@@ -53,12 +77,13 @@ Voice Library lassen sich über die API erst ab dem Starter-Tarif nutzen.
 ```sh
 export ELEVENLABS_API_KEY=...      # nie ins Repo schreiben
 export ELEVENLABS_VOICE_ID=...     # deine Stimme
-scripts/generate.sh                # erzeugt audio/<id>.mp3 für jede fehlende Zeile
-scripts/generate.sh 41 40          # bestimmte Ansagen neu erzeugen
+scripts/generate.sh                # erzeugt jede fehlende Datei in audio/
+scripts/generate.sh 41 7-3         # bestimmte Ansagen neu erzeugen
 scripts/build.sh                   # ogg/, voice.tar.gz, HASH.txt, SIZE.txt
 ```
 
-Alle 155 Ansagen zusammen sind rund 10.000 Zeichen.
+Eine Zeile in `sayings.txt` mit schon vorhandener Nummer ist eine weitere Variante
+(`audio/<id>-2.mp3`, `audio/<id>-3.mp3` …). Alle 189 Texte zusammen sind rund 12.000 Zeichen.
 
 ## Lizenz
 
@@ -73,4 +98,5 @@ Dateinummern.
 
 **English:** A funny, kid-friendly German voice pack for Dreame robot vacuums running Valetudo. Install
 it under *Robot Settings → Misc Settings → Voice packs* with the URL, hash and size above.
-`sayings.txt` maps each file id to its trigger and the German line.
+`sayings.txt` maps each file id to its trigger and the German line; repeated ids are variants that
+`robot/kichersauger-shuffle.sh` rotates while the robot is driving.
