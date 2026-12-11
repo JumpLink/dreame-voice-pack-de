@@ -1,0 +1,76 @@
+# Kichersauger – ein lustiges deutsches Sprachpaket für Dreame-Saugroboter
+
+Ein Sprachpaket für Dreame-Saugroboter mit [Valetudo](https://valetudo.cloud), gemacht für Kinder:
+Der Roboter kichert, gähnt, schnarcht, ruft um Hilfe, wenn er feststeckt, und will sofort wieder
+runter, wenn man ihn hochhebt. Die Hinweise bleiben dabei verständlich: Wenn eine Bürste klemmt, sagt
+er auch, welche.
+
+Die Stimme ist eine eigene Comic-Stimme, erstellt und gesprochen mit
+[ElevenLabs](https://elevenlabs.io) (Modell v3 mit Audio-Tags wie `[giggles]` oder `[snores]`).
+
+> **Stand:** Die Texte sind fertig, die Audiodateien folgen. Bis dahin fehlen `voice.tar.gz`,
+> `HASH.txt` und `SIZE.txt`.
+
+Getestet mit dem **Dreame Z10 Pro**. Andere Dreame-Modelle nutzen dieselben Dateinummern
+(L10 Pro, W10, D9 …) und sollten ebenso funktionieren; die Ansagen für Wischstationen sind
+enthalten.
+
+## Installation
+
+1. In Valetudo **Robot Settings → Misc Settings → Voice packs** öffnen.
+2. Eintragen:
+   - **URL:** `https://github.com/JumpLink/dreame-voice-pack-de/raw/main/voice.tar.gz`
+   - **Language Code:** `KICHER` (ein eigener Name, kein echter Sprachcode wie `DE`)
+   - **Hash:** der Inhalt von [`HASH.txt`](HASH.txt)
+   - **File size:** der Inhalt von [`SIZE.txt`](SIZE.txt) (Bytes)
+3. **Set Voice Pack** klicken.
+
+Bleibt der Ordner `/data/personalized_voice/KICHER/` auf dem Roboter leer, die Dateien von Hand
+kopieren:
+
+```sh
+scp ogg/*.ogg root@<roboter>:/data/personalized_voice/KICHER/
+```
+
+## Was er sagt
+
+Alle Texte stehen in [`sayings.txt`](sayings.txt): Dateinummer, wofür der Roboter sie abspielt, und
+der deutsche Text samt Regieanweisungen. Ein paar Beispiele:
+
+| Wann | Was er sagt |
+|---|---|
+| hochgehoben | *[panisch]* Hiiilfe, ich fliege! Lass mich runter, lass mich runter! Ich hab doch Höhenangst! |
+| steckt fest | *[ruft]* Hilfe! Hilfe! Ich stecke fest! |
+| fertig | *[jubelt]* Fertig! Alles blitzeblank! *[lacht]* Wer hat hier eigentlich so viel gekrümelt? |
+| Staubbeutel voll | *[rülpst]* Uff, der Staubbeutel ist voll. Ich bin pappsatt! |
+| ausschalten | *[gähnt]* Gute Nacht… schlaf schön… *[schnarcht]* |
+
+## Selbst bauen, mit eigener Stimme
+
+Voraussetzungen: `ffmpeg` (mit libvorbis), `curl`, `jq` und ein ElevenLabs-Konto. Stimmen aus der
+Voice Library lassen sich über die API erst ab dem Starter-Tarif nutzen.
+
+```sh
+export ELEVENLABS_API_KEY=...      # nie ins Repo schreiben
+export ELEVENLABS_VOICE_ID=...     # deine Stimme
+scripts/generate.sh                # erzeugt audio/<id>.mp3 für jede fehlende Zeile
+scripts/generate.sh 41 40          # bestimmte Ansagen neu erzeugen
+scripts/build.sh                   # ogg/, voice.tar.gz, HASH.txt, SIZE.txt
+```
+
+Alle 155 Ansagen zusammen sind rund 10.000 Zeichen.
+
+## Lizenz
+
+Skripte: [MIT](LICENSE). Texte und Audiodateien: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de),
+Pascal Garber.
+
+Danke an [Findus23/voice_pack_dreame](https://github.com/Findus23/voice_pack_dreame) und
+[ccoors/dreame_voice_packs](https://github.com/ccoors/dreame_voice_packs) für die Liste der
+Dateinummern.
+
+---
+
+**English:** A funny, kid-friendly German voice pack for Dreame robot vacuums running Valetudo. Install
+it under *Robot Settings → Misc Settings → Voice packs* with the URL, hash and size above.
+`sayings.txt` maps each file id to its trigger and the German line.
