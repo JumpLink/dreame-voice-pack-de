@@ -8,7 +8,7 @@
 0|Startup sound|[curious] Oh, ein neuer Tag! Welche Schätze liegen heute wohl auf dem Boden? [giggles]
 0|Startup sound|[singing] Guten Morgen, guten Morgen, ich dreh mich schon im Kreis! [laughs]
 0|Startup sound|[whispers] Psst, ich bin wach. [excited] Und ich hab einen Plan: Flusen jagen und dabei tanzen! [giggles]
-1|Waiting for the network configuration|[humming] Tralala... ich warte aufs WLAN. [giggles] Ich übe solange meine Pirouette.
+1|Waiting for the network configuration|[humming] Tralala... ich warte aufs WLAN. Verbinde dein Handy mit meinem WLAN und öffne im Browser die Adresse eins neun zwei Punkt eins sechs acht Punkt fünf Punkt eins. [giggles] Ich übe solange meine Pirouette.
 2|Wi-Fi password wrong|[confused] Hoppla! Das WLAN-Passwort passt nicht. Bitte prüf das Passwort und versuch es nochmal.
 3|Server unreachable|[sighs] Ich komme nicht zum Server durch. Bitte prüf das Heimnetz und versuch es später nochmal.
 4|Exited network configuration mode|Netzwerk-Einrichtung beendet. [cheerfully] Ich mache einen Knicks und sage tschüss!
@@ -101,7 +101,7 @@
 45|I am here (locate robot)|[whispers] Psst, hier unten! [giggles] Ich bin's, die Kichersaugerin.
 45|I am here (locate robot)|[excited] Kuckuck! Hier bin ich! Ich hab gerade einen Schatz entdeckt.
 45|I am here (locate robot)|[playfully] Warm... wärmer... ganz heiß! [giggles] Hier bin ich!
-46|Robot and phone connected, return to the app|Roboter und Handy sind verbunden. Bitte zurück zur App und kurz warten.
+46|Phone connected to the robot's hotspot, open 192.168.5.1 (Valetudo)|[cheerfully] Hallo Handy, schön, dass du da bist! [giggles] Öffne jetzt im Browser die Adresse eins neun zwei Punkt eins sechs acht Punkt fünf Punkt eins und trag dort dein WLAN ein.
 47|Start charging|[happy] Ladestation gefunden! Perfekte Landung! [giggles]
 47|Start charging|[happy sigh] Perfekt eingeparkt! Ich lade jetzt.
 47|Start charging|[proudly] Mit einer Drehung genau in die Station! Ich lade. [laughs]
@@ -190,7 +190,7 @@
 118|Buttons locked, hold the dock button to unlock|Knöpfe gesperrt. Halte den Haus-Knopf lange gedrückt, um sie zu entsperren.
 119|Buttons locked|[giggles] Knöpfe gesperrt! Nix da!
 120|Buttons unlocked|Knöpfe entsperrt.
-121|Robot and phone connected, return to the app|Roboter und Handy sind verbunden. Bitte zurück zur App und kurz warten.
+121|Phone connected to the robot's hotspot, open 192.168.5.1 (Valetudo)|[cheerfully] Hallo Handy, schön, dass du da bist! [giggles] Öffne jetzt im Browser die Adresse eins neun zwei Punkt eins sechs acht Punkt fünf Punkt eins und trag dort dein WLAN ein.
 122|Continuous positioning, please wait|[curious] Ich suche immer noch, wo ich bin. Bitte warten...
 126|Start cleaning|[excited] Los geht's mit dem Saugen!
 126|Start cleaning|[cheerfully] Tanzfläche frei, ich sauge los!
