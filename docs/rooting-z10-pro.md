@@ -8,10 +8,10 @@ One of the two installs went wrong and left the robot unbootable. What broke and
 in [recovery-fel-fes.md](recovery-fel-fes.md).
 
 **Who did what.** I rooted the first unit by hand, following the Valetudo guide. For the second unit
-I had an AI coding agent (Claude) do the install: it wrote and ran the install script, and that
-script did not check that `patchBL` ran. The agent also did the recovery and wrote these notes and
-the tools in [`tools/fes`](../tools/fes). I supervised and handled the hardware (UART, USB stick,
-FEL mode).
+I had AI coding agents do the install: an agent wrote and ran the install script, and that script
+did not check that `patchBL` ran. The recovery was done by two agents, mostly Kimi K3.1 Pro at the
+start and then Claude; Claude wrote these notes and put the tools in [`tools/fes`](../tools/fes)
+into shape. I supervised and handled the hardware (UART, USB stick, FEL mode).
 
 ## Wiring
 

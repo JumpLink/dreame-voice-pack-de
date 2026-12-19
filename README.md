@@ -115,8 +115,9 @@ Eine Zeile in `sayings.txt` mit schon vorhandener Nummer ist eine weitere Varian
 ## Roboter rooten und retten
 
 Neben dem Sprachpaket liegen hier Notizen zum Dreame Z10 Pro (auf Englisch). Den ersten Roboter
-habe ich von Hand gerootet. Beim zweiten hat ein KI-Agent (Claude) die Installation, die Rettung
-und diese Notizen gemacht, ich habe beaufsichtigt und die Hardware bedient:
+habe ich von Hand gerootet. Beim zweiten haben KI-Agenten die Installation und die Rettung gemacht
+(anfangs vor allem Kimi K3.1 Pro, danach Claude), die Notizen hat Claude geschrieben. Ich habe
+beaufsichtigt und die Hardware bedient:
 
 - [docs/rooting-z10-pro.md](docs/rooting-z10-pro.md): Erfahrungen beim Rooten über UART, Installation
   vom USB-Stick statt über das Roboter-WLAN, und die eine Prüfung, die den Roboter vor dem Brick
