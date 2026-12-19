@@ -16,7 +16,7 @@ Es gibt zwei Stimmen mit eigenem Charakter:
 | **Kichersaugerin** | tanzende Entdeckerin: der Boden ist ihre Tanzfläche, Flusen sind Schätze, hochgehoben fühlt sie sich wie eine Ballerina | [`kichersaugerin/`](kichersaugerin) | `KICHERIN` |
 
 Für die häufigsten Anlässe (Start, fertig, hochgehoben, steckt fest, laden …) gibt es mehrere
-verschiedene Sprüche, beim Kichersauger je drei, bei der Kichersaugerin bis zu zehn. Damit sie abwechseln, braucht es ein kleines Skript auf dem Roboter, siehe
+verschiedene Sprüche, bis zu sechs, beim Hochheben sogar zehn. Damit sie abwechseln, braucht es ein kleines Skript auf dem Roboter, siehe
 [Abwechslung](#abwechslung). Ohne das Skript spricht er immer den ersten Spruch.
 
 Getestet mit dem **Dreame Z10 Pro**. Andere Dreame-Modelle nutzen dieselben Dateinummern
@@ -108,7 +108,7 @@ PACK=kichersaugerin scripts/build.sh   # dasselbe für die Kichersaugerin
 ```
 
 Eine Zeile in `sayings.txt` mit schon vorhandener Nummer ist eine weitere Variante
-(`audio/<id>-2.mp3`, `audio/<id>-3.mp3` …). Alle 189 Texte zusammen sind rund 12.000 Zeichen.
+(`audio/<id>-2.mp3`, `audio/<id>-3.mp3` …). Die 228 Texte des Kichersaugers sind zusammen rund 14.000 Zeichen.
 
 ## Roboter rooten und retten
 

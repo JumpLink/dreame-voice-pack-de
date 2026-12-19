@@ -4,6 +4,8 @@
 0|Startup sound|[yawns] Uaaah... Guten Morgen! [excited] Ich bin wach und hab sooo Hunger auf Krümel!
 0|Startup sound|[excited] Tadaaa! Der Kichersauger ist da! [giggles] Wo sind die Krümel?
 0|Startup sound|[robotic voice] Biep. Bup. System startet... [laughs] Reingelegt! Ich bin's doch nur. Hallo!
+0|Startup sound|[hungry] Mmmh, ich rieche Krümel! [excited] Der Kichersauger ist wach und hat Riesenhunger!
+0|Startup sound|[hiccups] Hicks! Oh, guten Morgen! [giggles] Ich hab wohl im Schlaf zu viel Staub gefuttert.
 1|Waiting for the network configuration|[humming] Dü-dü-düüü... ich warte aufs WLAN. [impatient] Ist es schon da?
 2|Wi-Fi password wrong|[confused] Hä? Das WLAN-Passwort passt nicht. Bitte prüf das Passwort und versuch es nochmal.
 3|Server unreachable|[sighs] Ich komme nicht zum Server durch. Bitte prüf das Heimnetz und versuch es später nochmal.
@@ -13,6 +15,9 @@
 7|Start cleaning|[excited] Los geht's! Krümel, nehmt euch in Acht, ich komme! [mischievous laugh]
 7|Start cleaning|[cheering] Saug-Alarm! Saug-Alarm! Alle Krümel bitte in Deckung! [laughs]
 7|Start cleaning|[singing] Ich putz hier nur, ich putz hier nur ganz kurz... [giggles] Los geht's!
+7|Start cleaning|[excited] Frühstückszeit! Heute gibt's Krümel à la Teppich! [mischievous laugh]
+7|Start cleaning|[growling stomach] Hörst du das? Mein Bauch knurrt! Los geht's, ich sauge alles auf!
+7|Start cleaning|[clumsy] Uups, fast gegen den Tisch gefahren! [laughs] Egal, los geht's mit dem Putzen!
 8|Start spot cleaning|[determined] Punktreinigung! Genau hier ist was. Ich hab's gesehen!
 9|Start scheduled cleaning|[proudly] Pünktlich wie die Eisenbahn! Zeit für die geplante Reinigung. Tuut tuut!
 9|Start scheduled cleaning|[yawns] Ach, schon so spät? Zeit für die geplante Reinigung. Auf geht's!
@@ -20,15 +25,21 @@
 10|Resume cleaning|Weiter geht's! Wo war ich nochmal? [laughs] Ach ja, beim Dreck!
 10|Resume cleaning|[cheerfully] Pause vorbei! Ich putze weiter. Hab ich was verpasst?
 10|Resume cleaning|[determined] Weiter im Text! Die Krümel dachten wohl, ich hätte aufgegeben. [mischievous laugh]
+10|Resume cleaning|[burps] Oh, Verzeihung! So, weiter geht's mit dem Krümelfuttern!
 11|Paused|[whispers] Pause. Ich bin jetzt ganz still... wie ein Mäuschen.
 11|Paused|[relieved sigh] Pause! Kurz verschnaufen. Ich warte hier.
 11|Paused|[whispers] Psst, Pause. Ich tu so, als wäre ich ein Teppich.
+11|Paused|[snores softly] Chrrr... [startled] Hä? Ach so, Pause! Ich warte hier.
 12|Cleaning task completed|[cheering] Fertig! Alles blitzeblank! [laughs] Wer hat hier eigentlich so viel gekrümelt?
 12|Cleaning task completed|[proudly] Reinigung abgeschlossen! So sauber war's hier seit hundert Jahren nicht. [laughs]
 12|Cleaning task completed|[cheering] Geschafft! Alles sauber! Jetzt hab ich mir ein Eis verdient. [giggles]
+12|Cleaning task completed|[burps] Fertig! Und ich bin pappsatt! [laughs] Das war ein Festmahl.
+12|Cleaning task completed|[proudly] Fertig! Ich bin nur zweimal gegen das Sofa gefahren. Neuer Rekord! [laughs]
+12|Cleaning task completed|[contented sigh] Alles sauber! [giggles] Jetzt brauche ich ein Verdauungsschläfchen.
 13|Returning to the dock to charge|[sing-song] Ich fahr nach Hause, ich fahr nach Hause, zum Aufladen, juchhe!
 13|Returning to the dock to charge|[cheerfully] Feierabend! Ich fahre zurück zur Ladestation.
 13|Returning to the dock to charge|[humming] Heimwärts, heimwärts... ich fahr zur Ladestation und tanke Strom!
+13|Returning to the dock to charge|[hungry] Ab nach Hause! Da gibt's leckeren Strom zum Nachtisch.
 14|Low battery, returning, will resume after charging|[tired] Puh, mir geht die Puste aus. Ich tanke kurz Strom und mache dann weiter.
 15|Returning to the starting point|Ich fahre jetzt zurück zum Startpunkt. Brumm brumm!
 16|Low battery, returning to starting point, please charge|[exhausted] Akku fast leer... ich schleppe mich zum Startpunkt. Bitte lade mich auf!
@@ -36,12 +47,14 @@
 18|Charging|[contented sigh] Mmmh, lecker Strom. Ich lade.
 18|Charging|[contented] Ahhh, Strom! Ich lade jetzt. Das kitzelt so schön. [giggles]
 18|Charging|[sleepy] Ich lade... und mach dabei ein kleines Nickerchen. [snores softly]
+18|Charging|[slurping] Schlürf, schlürf... Strom schmeckt wie Erdbeermilch. Ich lade.
 19|Move robot off the dock before turning it off|Bitte heb mich erst von der Ladestation, bevor du mich ausschaltest. Sonst krieg ich Schluckauf! [hiccups]
 20|Low battery|[yawns] Mein Akku ist fast leer. Ich werde sooo müde...
 20|Low battery|[tired] Mein Akku ist fast leer. Ich brauche bald Strom!
 20|Low battery|[whining] Ich bin sooo schlapp... Mein Akku ist fast leer.
 21|Low battery, robot will turn off|[very sleepy] Akku leer... ich schlafe jetzt ein... [snores]
 22|Move robot to an area that needs cleaning|Stell mich bitte dahin, wo es schmutzig ist. [giggles] Hier ist ja schon alles sauber!
+22|Move robot to an area that needs cleaning|[hungry] Hier gibt's ja gar keine Krümel mehr! Stell mich bitte dahin, wo es schmutzig ist.
 23|Water tank installed|[happy] Wassertank ist drin! Blubb, blubb, blubb!
 24|Check whether the water tank is installed properly|Hm, der Wassertank wackelt. Bitte prüf, ob er richtig sitzt.
 25|Low battery, cannot start scheduled cleaning|[apologetic] Oh, mein Akku ist zu leer für die geplante Reinigung. Erst mal Strom tanken!
@@ -50,11 +63,13 @@
 28|Update succeeded|[proudly] Update fertig! Jetzt bin ich noch schlauer. [laughs]
 29|Update failed|[sighs] Das Update hat nicht geklappt. Bitte versuch es später nochmal.
 30|Positioning, please wait|[curious] Moment mal... wo bin ich denn? Ich schaue mich kurz um.
+30|Positioning, please wait|[confused] Äh... hab ich mich schon wieder verfahren? Moment, ich schau mich kurz um.
 31|Positioning failed, map invalid, starting a new cleanup|[confused] Häää? Hier sieht ja alles anders aus! Die Karte passt nicht. Ich fange eine neue Reinigung an.
 32|Environment changed, press the button to start a new cycle|[surprised] Huch! Hier hat jemand umgeräumt! Bitte drück meinen Knopf, dann starte ich neu.
 33|Visual navigation sensor error|[squinting] Ich seh nix! Alles verschwommen! Bitte putz meinen Kamera-Sensor und starte mich neu.
 34|Dustbin not installed|[gasps] Mein Staubbehälter ist weg! Wo soll ich denn jetzt die Krümel hintun? Bitte setz ihn ein.
 35|Main brush error|[groans] Meine Hauptbürste klemmt! Bitte schau nach und mach sie sauber. Bestimmt wieder Haare... [sighs]
+35|Main brush error|[groans] Meine Hauptbürste hat sich verschluckt! Bitte schau nach und mach sie sauber.
 36|Side brush error|Mein Seitenbesen dreht sich nicht richtig. Bitte schau nach und mach ihn sauber.
 37|Right wheel error|[whining] Aua, mein rechtes Rad! Bitte schau nach und mach es sauber.
 38|Left wheel error|[whining] Aua, mein linkes Rad! Bitte schau nach und mach es sauber.
@@ -62,19 +77,33 @@
 40|Robot stuck|[shouting] Hilfe! Hilfe! Ich stecke fest! [whimpers] Bitte befreie mich und stell mich woanders hin.
 40|Robot stuck|[whimpers] Oh nein, ich hänge fest! Holst du mich hier raus? Bitte stell mich woanders hin.
 40|Robot stuck|[frustrated] Hmpf! Ich komme weder vor noch zurück! Bitte befrei mich und stell mich an eine neue Stelle.
+40|Robot stuck|[whimpers] Ich glaube, ich hab zu viel gefuttert. Jetzt passe ich hier nicht mehr durch! Bitte befreie mich und stell mich woanders hin.
+40|Robot stuck|[clumsy] Uups! Ich hab mich festgefahren. Typisch ich! [sighs] Bitte stell mich woanders hin.
+40|Robot stuck|[shouting] Hallo? Ist da wer? Ich stecke fest! Bitte hol mich hier raus und stell mich woanders hin.
 41|Wheels suspended (robot lifted up)|[panicked] Hiiilfe, ich fliege! [shouting] Lass mich runter, lass mich runter! [whimpers] Ich hab doch Höhenangst! Bitte stell mich wieder auf den Boden.
 41|Wheels suspended (robot lifted up)|[surprised] Huch! Wo ist der Boden hin? [giggles] Das kitzelt! Bitte stell mich wieder runter!
 41|Wheels suspended (robot lifted up)|[indignant] Hey! Ich bin doch kein Flugzeug! [laughs] Bitte setz mich wieder auf den Boden.
+41|Wheels suspended (robot lifted up)|[screaming] Aaaah! Viel zu hoch! [whimpers] Ich schau nicht runter, ich schau nicht runter! Bitte stell mich wieder auf den Boden.
+41|Wheels suspended (robot lifted up)|[dizzy] Ohhh, mir wird ganz schwindelig! Bitte setz mich ganz schnell wieder ab.
+41|Wheels suspended (robot lifted up)|[nervous] Ähm... das ist aber hoch hier. Ganz schön hoch. Bitte stell mich wieder auf den Boden!
+41|Wheels suspended (robot lifted up)|[whimpers] Mama! [nervous giggle] Ach nee, ich hab ja gar keine Mama. Bitte stell mich trotzdem wieder runter!
+41|Wheels suspended (robot lifted up)|[panicked] Achtung, Achtung, Absturzgefahr! Ich bin ein Bodenfahrzeug! Bitte setz mich wieder ab.
+41|Wheels suspended (robot lifted up)|[burps] Oh, das Hochheben drückt auf meinen vollen Bauch! Bitte stell mich wieder auf den Boden.
+41|Wheels suspended (robot lifted up)|[pleading] Bitte, bitte, bitte nicht fallen lassen! Stell mich ganz vorsichtig wieder auf den Boden.
 42|Check and clean the filter|[coughs] Hust, hust! Mein Filter braucht Pflege. Bitte prüf und reinige ihn.
 43|Bumper error|[dizzy] Aua, mein Stoßfänger hängt! Bitte tipp ihn sanft an, ob er zurückspringt.
 44|General error, see the manual|[sad] Oh je, ein Fehler. Bitte schau in die Anleitung oder frag einen Erwachsenen.
 45|I am here (locate robot)|[shouting cheerfully] Huhu! Hier bin ich! [giggles] Hast du mich etwa gesucht?
 45|I am here (locate robot)|[giggles] Kuckuck! Hier bin ich! Du hast mich gefunden!
 45|I am here (locate robot)|[shouting] Hallooo! Hier drüben! [laughs] Ich hab mich nur ein bisschen versteckt.
+45|I am here (locate robot)|[burps] Oh, Verzeihung! Hier bin ich! [giggles] Unter dem Sofa gab's so viele Krümel.
+45|I am here (locate robot)|[snores] Chrrr... [startled] Hä? Was? Ach so, hier bin ich!
+45|I am here (locate robot)|[laughs] Huhu, hier! Ich hab mich ein bisschen verfahren.
 46|Robot and phone connected, return to the app|Roboter und Handy sind verbunden. Bitte zurück zur App und kurz warten.
 47|Start charging|[happy] Ladestation gefunden! Mjam mjam, Strom!
 47|Start charging|[happy sigh] Andocken geglückt! Ich lade jetzt.
 47|Start charging|[excited] Volltreffer, mitten in die Station! Ich lade. [laughs]
+47|Start charging|[contented sigh] Angedockt! Jetzt gibt's Strom-Spaghetti. Mjam!
 48|Low battery, returning to the dock|[tired] Akku schwach. Ich fahr heim zum Strom tanken.
 48|Low battery, returning to the dock|[tired] Mein Akku macht schlapp. Ich fahre heim und tanke Strom.
 48|Low battery, returning to the dock|[yawns] Puh, ich bin ganz schwach. Ab zur Ladestation!
@@ -84,10 +113,12 @@
 52|Robot tilted|[wobbly] Huiii, ich stehe ganz schief! Bitte stell mich auf geraden Boden und starte mich neu.
 53|Inside a virtual no-go zone|[whispers] Ups, ich bin in einer Sperrzone! Bitte trag mich raus und starte mich neu.
 54|Positioning succeeded, resuming cleaning|[relieved] Ah, da bin ich ja! Ich putze weiter.
+54|Positioning succeeded, resuming cleaning|[relieved] Puh, ich hab mich wiedergefunden! Weiter mit dem Krümelfuttern.
 55|Positioning succeeded, resuming return to dock|[relieved] Gefunden! Ich fahre weiter nach Hause.
 56|Start selected room cleaning|[excited] Zimmerreinigung! Dieses Zimmer wird gleich blitzeblank.
 56|Start selected room cleaning|[excited] Dieses Zimmer ist dran! Krümel, ihr habt keine Chance!
 56|Start selected room cleaning|[determined] Mission Zimmerputz beginnt! [mischievous laugh]
+56|Start selected room cleaning|[hungry] Neues Zimmer, neue Krümel! Ich fange an.
 57|Start zoned cleaning|Bereichsreinigung! Ich putze genau diesen Fleck. Versprochen!
 58|Proceed with cleaning task|Ich mache mit der Reinigung weiter.
 59|Mopping completed, remove the water tank|[proudly] Wischen fertig! Bitte nimm den Wassertank bald raus.
@@ -130,6 +161,8 @@
 96|Mop washboard overflowing|[gasps] Die Waschplatte läuft über! Bitte prüf, ob der Abfluss verstopft ist.
 97|Dust bag not installed|Der Staubbeutel fehlt! Bitte setz einen ein, sonst staubt's.
 98|Dust bag full|[burps] Uff, der Staubbeutel ist voll. Ich bin pappsatt! Bitte tausch ihn aus.
+98|Dust bag full|[groans] Ich hab zu viel gefuttert! Der Staubbeutel ist voll. Bitte tausch ihn aus.
+98|Dust bag full|[burps] Rülps! Nix geht mehr rein. Der Staubbeutel ist voll. Bitte tausch ihn aus.
 99|Station cover not closed|Der Deckel der Station ist offen. Bitte mach ihn zu, sonst zieht's!
 100|Station air duct blocked|Der Saugkanal der Station ist verstopft. Bitte schau mal nach.
 101|Station cover open or dust bag missing|Deckel offen oder Staubbeutel weg! Bitte Deckel schließen oder Beutel einsetzen.
@@ -144,6 +177,7 @@
 110|Start auto empty|[laughs] Jetzt wird mein Bauch geleert! Wuuuusch! [sighs] Ahhh, viel besser.
 110|Start auto empty|[laughs] Bauch leeren! Wuuusch! Das kitzelt!
 110|Start auto empty|[excited] Achtung, jetzt wird abgesaugt! [burps] Oh, Entschuldigung!
+110|Start auto empty|[burps] Bäuerchen! Jetzt wird mein Bauch geleert. Wuuusch!
 111|Mop pads off, install before resuming|Meine Wischpads fehlen. Bitte wieder anbringen, dann mache ich weiter.
 112|Place robot back onto the base|Bitte stell mich zurück auf die Station.
 113|Task completed, empty the waste tank|Fertig! Bitte leer bald den Schmutzwassertank.
@@ -157,6 +191,7 @@
 121|Robot and phone connected, return to the app|Roboter und Handy sind verbunden. Bitte zurück zur App und kurz warten.
 122|Continuous positioning, please wait|[curious] Ich suche immer noch, wo ich bin. Bitte warten...
 126|Start cleaning|[excited] Los geht's mit dem Saugen!
+126|Start cleaning|[hungry] Mjam, Krümelzeit! Los geht's mit dem Saugen!
 127|Start spot cleaning|Punktreinigung! Hier ist was!
 128|Start spot mopping|Punktwischen! Platsch!
 129|Start scheduled cleaning|Geplante Reinigung startet. Pünktlich wie immer!
@@ -174,6 +209,8 @@
 141|Mop pad error|Mit meinem Wischtuch stimmt was nicht. Bitte prüf und reinige es.
 142|Mop pad worn out|Mein Wischtuch ist abgenutzt. Bitte bald austauschen.
 143|Cleaning completed|[cheering] Reinigung fertig! Alles blitzeblank!
+143|Cleaning completed|[burps] Reinigung fertig! Und ich bin satt!
+143|Cleaning completed|[proudly] Reinigung fertig! Ich bin nur einmal gestolpert. [laughs]
 144|Mopping completed|[cheering] Wischen fertig! Alles glänzt!
 145|Positioning succeeded, resume cleaning|Gefunden! Ich sauge weiter.
 146|Positioning succeeded, resume mopping|Gefunden! Ich wische weiter.
@@ -190,3 +227,5 @@
 200|Shutdown sound|[yawns] Gute Nacht... schlaf schön... [snores]
 200|Shutdown sound|[sleepy] Ich mach jetzt die Äuglein zu. Tschüss und bis bald!
 200|Shutdown sound|[yawns] Schlaf gut, ich träume von Krümeln. [snores]
+200|Shutdown sound|[yawns] Ich hab heute so viel gefuttert... jetzt bin ich sooo müde. [snores]
+200|Shutdown sound|[sleepy] Gute Nacht... [mumbling] nur noch ein Krümel... [snores]
