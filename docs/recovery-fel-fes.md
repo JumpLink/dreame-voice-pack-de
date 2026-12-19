@@ -18,8 +18,7 @@ What you need:
 
 - UART console and the micro-USB port of the breakout board, as for rooting.
 - A factory image for exactly this model and firmware (Allwinner IMAGEWTY format), unpacked with
-  `awimage` from awutils. Ours was kindly provided by Dennis Giese; it is not linked or
-  redistributed here.
+  `awimage` from awutils. It is not linked or redistributed here.
 - [libefex](https://github.com/YuzukiTsuru/libefex) and the tools in [`tools/fes`](../tools/fes).
 
 ## Hardware facts
