@@ -95,9 +95,20 @@ scripts/build.sh                   # ogg/, voice.tar.gz, HASH.txt, SIZE.txt
 Eine Zeile in `sayings.txt` mit schon vorhandener Nummer ist eine weitere Variante
 (`audio/<id>-2.mp3`, `audio/<id>-3.mp3` …). Alle 189 Texte zusammen sind rund 12.000 Zeichen.
 
+## Roboter rooten und retten
+
+Neben dem Sprachpaket liegen hier unsere Notizen zum Dreame Z10 Pro (auf Englisch):
+
+- [docs/rooting-z10-pro.md](docs/rooting-z10-pro.md): Erfahrungen beim Rooten über UART, Installation
+  vom USB-Stick statt über das Roboter-WLAN, und die eine Prüfung, die den Roboter vor dem Brick
+  bewahrt.
+- [docs/recovery-fel-fes.md](docs/recovery-fel-fes.md): Wie ein Z10 Pro mit gelöschtem Flash unter
+  Linux über FEL/FES wieder auf die Werksfirmware kam, mit den kleinen Werkzeugen in
+  [tools/fes](tools/fes).
+
 ## Lizenz
 
-Skripte: [MIT](LICENSE). Texte und Audiodateien: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de),
+Skripte, Werkzeuge und Notizen: [MIT](LICENSE). Texte und Audiodateien: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de),
 Pascal Garber.
 
 Danke an [Findus23/voice_pack_dreame](https://github.com/Findus23/voice_pack_dreame) und
