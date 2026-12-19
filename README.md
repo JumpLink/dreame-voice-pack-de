@@ -5,8 +5,10 @@ Der Roboter kichert, gähnt, schnarcht, ruft um Hilfe, wenn er feststeckt, und w
 runter, wenn man ihn hochhebt. Die Hinweise bleiben dabei verständlich: Wenn eine Bürste klemmt, sagt
 er auch, welche.
 
-Die Stimme ist eine eigene Comic-Stimme, erstellt und gesprochen mit
-[ElevenLabs](https://elevenlabs.io) (Modell v4 mit Audio-Tags wie `[giggles]` oder `[snores]`).
+Die Stimmen sind eigene Comic-Stimmen, die ich in [ElevenLabs](https://elevenlabs.io) entworfen
+habe; gesprochen hat sie das Modell v4 mit Audio-Tags wie `[giggles]` oder `[snores]`. Die Sprüche
+in den beiden `sayings.txt` und die Skripte hat ein KI-Agent (Claude) nach meinen Vorgaben
+geschrieben.
 
 Es gibt zwei Stimmen mit eigenem Charakter:
 
@@ -134,7 +136,9 @@ Dateinummern.
 
 ---
 
-**English:** A funny, kid-friendly German voice pack for Dreame robot vacuums running Valetudo. Install
+**English:** A funny, kid-friendly German voice pack for Dreame robot vacuums running Valetudo. The
+voices were designed in ElevenLabs; the lines and scripts were written by an AI agent (Claude) to my
+brief. Install
 it under *Robot Settings → Misc Settings → Voice packs* with the URL, hash and size above.
 `sayings.txt` maps each file id to its trigger and the German line; repeated ids are variants that
 `robot/kichersauger-shuffle.sh` rotates while the robot is driving.
