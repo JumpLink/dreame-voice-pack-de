@@ -15,6 +15,10 @@ addresses, no API keys, nothing about the household.
   `robot/kichersauger-shuffle.sh` can rotate `<id>.ogg` among them (only while the robot drives).
 - Generation goes through the ElevenLabs MCP (voice "Dreame Z10 Pro 2", model `eleven_v4`, one take
   per line) or `scripts/generate.sh`.
+- Two packs: the male "Kichersauger" at the root, the female "Kichersaugerin" in `kichersaugerin/`
+  (voice "Dreame Z10 Pro Female", language code `KICHERIN`), same layout, built with
+  `PACK=kichersaugerin scripts/build.sh`. Both are funny and giggly but differ in character
+  (clumsy glutton vs. dancing explorer); keep their lines distinct, not copies.
 - `docs/` and `tools/fes/` hold the Z10 Pro rooting and FEL/FES recovery notes, in English. They are
   field reports: state what was measured and mark assumptions. Never add a serial number, MAC, key,
   Wi-Fi name, build-job ID, backup content or an unredacted UART log, and do not link or ship

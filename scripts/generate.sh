@@ -2,7 +2,7 @@
 # Generate audio for every line of sayings.txt with the ElevenLabs API.
 # Use this to rebuild the pack with your own voice:
 #
-#   ELEVENLABS_API_KEY=... ELEVENLABS_VOICE_ID=... scripts/generate.sh [name ...]
+#   ELEVENLABS_API_KEY=... ELEVENLABS_VOICE_ID=... [PACK=kichersaugerin] scripts/generate.sh [name ...]
 #
 # The first line of an id becomes audio/<id>.mp3, every repeated line a variant
 # audio/<id>-<n>.mp3 (n = 2, 3, ...). Without names it generates every file that
@@ -11,6 +11,8 @@
 set -euo pipefail
 
 cd "$(dirname "$0")/.."
+# PACK=kichersaugerin builds the female pack in its own folder.
+cd "${PACK:-.}"
 
 : "${ELEVENLABS_API_KEY:?set ELEVENLABS_API_KEY}"
 : "${ELEVENLABS_VOICE_ID:?set ELEVENLABS_VOICE_ID}"

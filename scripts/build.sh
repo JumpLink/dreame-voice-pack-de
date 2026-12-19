@@ -6,6 +6,8 @@
 set -euo pipefail
 
 cd "$(dirname "$0")/.."
+# PACK=kichersaugerin builds the female pack in its own folder.
+cd "${PACK:-.}"
 
 rate=22050
 rm -rf ogg

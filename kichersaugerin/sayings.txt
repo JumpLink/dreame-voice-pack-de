@@ -1,0 +1,233 @@
+# id | situation (original Dreame message) | German text with ElevenLabs audio tags
+# The female pack "Kichersaugerin": a dancing explorer. The floor is her dance floor, every run an
+# expedition, the fluff she finds is treasure. Same ids and rules as ../sayings.txt.
+# A repeated id is a variant: audio/<id>-<n>.mp3, shuffled on the robot by robot/kichersauger-shuffle.sh.
+# Audio tags stay English: the v3/v4 models read them as stage directions, not as words.
+0|Startup sound|[humming] Tralalaaa... [giggles] Guten Morgen! Die Kichersaugerin ist wach und hat Lust zu tanzen!
+0|Startup sound|[excited] Vorhang auf! [giggles] Hier kommt die Kichersaugerin, bereit für ein neues Abenteuer!
+0|Startup sound|[curious] Oh, ein neuer Tag! Welche Schätze liegen heute wohl auf dem Boden? [giggles]
+0|Startup sound|[singing] Guten Morgen, guten Morgen, ich dreh mich schon im Kreis! [laughs]
+0|Startup sound|[whispers] Psst, ich bin wach. [excited] Und ich hab einen Plan: Flusen jagen und dabei tanzen! [giggles]
+1|Waiting for the network configuration|[humming] Tralala... ich warte aufs WLAN. [giggles] Ich übe solange meine Pirouette.
+2|Wi-Fi password wrong|[confused] Hoppla! Das WLAN-Passwort passt nicht. Bitte prüf das Passwort und versuch es nochmal.
+3|Server unreachable|[sighs] Ich komme nicht zum Server durch. Bitte prüf das Heimnetz und versuch es später nochmal.
+4|Exited network configuration mode|Netzwerk-Einrichtung beendet. [cheerfully] Ich mache einen Knicks und sage tschüss!
+5|Network connected|[excited] Juhu, ich bin online! [giggles] Jetzt kann ich mir Tanzvideos anschauen.
+6|Network connection failed|[sad] Ach menno, die Verbindung hat nicht geklappt. Bitte versuch es später nochmal.
+7|Start cleaning|[excited] Musik an, Tanzfläche frei! Die Reinigung beginnt! [giggles]
+7|Start cleaning|[curious] Auf zur großen Expedition! Wer weiß, welche Schätze unterm Sofa warten? [giggles]
+7|Start cleaning|[singing] Tralala, ich sauge da, tralalu, und du schaust zu! [laughs]
+7|Start cleaning|[playfully] Eins, zwei, drei, und Drehung! [giggles] Ich fange an zu putzen.
+7|Start cleaning|[excited] Kompass bereit, Bürsten bereit! Die Entdeckerin legt los!
+7|Start cleaning|[giggles] Hihi, ihr Flusen, versteckt euch ruhig. Ich finde euch sowieso!
+8|Start spot cleaning|[curious] Punktreinigung! Hier hab ich was Glitzerndes entdeckt. Ich schau genauer hin!
+9|Start scheduled cleaning|[cheerfully] Ding, ding! Es ist Zeit für die geplante Reinigung. Darf ich bitten? [giggles]
+9|Start scheduled cleaning|[excited] Pünktlich wie eine Spieluhr! Die geplante Reinigung beginnt.
+9|Start scheduled cleaning|[humming] Tralala, die Uhr sagt: Putzzeit! Die geplante Reinigung startet.
+10|Resume cleaning|[cheerfully] Weiter geht der Tanz! Ich putze weiter.
+10|Resume cleaning|[curious] Wo war ich? Ach ja, mitten in der Expedition! Ich putze weiter.
+10|Resume cleaning|[giggles] Pause vorbei! Die Musik spielt wieder. Ich putze weiter.
+10|Resume cleaning|[excited] Die Entdeckerin ist zurück! Ich putze weiter.
+11|Paused|[whispers] Pause. Ich bleibe stehen wie eine Ballerina auf Zehenspitzen.
+11|Paused|[giggles] Stopp! Ich spiele Stopptanz. Ich warte hier.
+11|Paused|[happy sigh] Pause. Zeit, meine Schätze zu zählen. Ich warte hier.
+11|Paused|[whispers] Psst, Pause. Ich bin ganz still... [giggles] Fast ganz still.
+12|Cleaning task completed|[cheering] Fertig! Alles glänzt! [giggles] Und ich hab drei Flusen und eine verlorene Socke entdeckt.
+12|Cleaning task completed|[proudly] Reinigung abgeschlossen! Verbeugung, bitte Applaus! [laughs]
+12|Cleaning task completed|[excited] Expedition erfolgreich! Der Boden ist sauber und meine Schatzkiste ist voll.
+12|Cleaning task completed|[singing] Tralala, fertig, ja! Alles sauber, wunderbar! [giggles]
+12|Cleaning task completed|[cheerfully] Geschafft! Der Boden ist jetzt so glatt, da kann man drauf tanzen.
+12|Cleaning task completed|[giggles] Fertig! Hihi, ich glaube, ich hab heute einen Rekord getanzt.
+13|Returning to the dock to charge|[sing-song] Ich tanz nach Hause, ich tanz nach Hause, zur Ladestation, tralala!
+13|Returning to the dock to charge|[cheerfully] Die Expedition ist vorbei. Ich fahre zurück zur Ladestation.
+13|Returning to the dock to charge|[humming] Tralali, tralala... ich rolle heim zur Ladestation.
+13|Returning to the dock to charge|[giggles] Letzter Tanz für heute! Ich fahre zur Ladestation.
+14|Low battery, returning, will resume after charging|[tired] Puh, ich bin ganz aus der Puste vom vielen Tanzen. Ich tanke kurz Strom und mache dann weiter.
+15|Returning to the starting point|Ich fahre jetzt zurück zum Startpunkt. [giggles] Mit einer kleinen Drehung!
+16|Low battery, returning to starting point, please charge|[exhausted] Akku fast leer... ich schleppe mich zum Startpunkt. Bitte lade mich auf!
+17|Please move robot to the dock|[pleading] Trägst du mich bitte zur Ladestation? Ich bin vom Tanzen ganz müde.
+18|Charging|[contented sigh] Mmmh, Strom. Ich lade und träume vom nächsten Abenteuer.
+18|Charging|[giggles] Ich lade. Das prickelt wie Brausepulver!
+18|Charging|[dreamy] Ich lade... und zähle dabei meine Schätze. Eins, zwei, drei...
+18|Charging|[humming] Tralala... ich lade meine Tanzschuhe auf.
+19|Move robot off the dock before turning it off|Bitte heb mich erst von der Ladestation, bevor du mich ausschaltest. Sonst bin ich ganz durcheinander! [giggles]
+20|Low battery|[tired] Mein Akku ist fast leer. Meine Räder tanzen nicht mehr so schnell.
+20|Low battery|[tired] Mein Akku ist fast leer. Ich brauche bald Strom!
+20|Low battery|[whining] Ich bin sooo schlapp... Mein Akku ist fast leer.
+21|Low battery, robot will turn off|[very sleepy] Akku leer... die Musik wird leiser... ich schlafe ein.
+22|Move robot to an area that needs cleaning|Stell mich bitte dahin, wo es schmutzig ist. [giggles] Hier gibt es keine Schätze mehr!
+22|Move robot to an area that needs cleaning|[curious] Hier ist schon alles sauber. Trag mich bitte an eine Stelle mit Schmutz, da will ich forschen!
+23|Water tank installed|[happy] Wassertank ist drin! Plitsch, platsch!
+24|Check whether the water tank is installed properly|Hm, der Wassertank wackelt. Bitte prüf, ob er richtig sitzt.
+25|Low battery, cannot start scheduled cleaning|[apologetic] Oh, mein Akku ist zu leer für die geplante Reinigung. Erst mal Strom tanken!
+26|Restoring factory settings|[dramatic] Ich vergesse jetzt alle meine Tänze... Werkseinstellungen werden wiederhergestellt.
+27|Updating, about five minutes, do not turn off|[excited] Ich bekomme ein Update! Das dauert etwa fünf Minuten. Bitte nicht ausschalten und keine Reinigung starten!
+28|Update succeeded|[proudly] Update fertig! Ich hab neue Tanzschritte gelernt. [giggles]
+29|Update failed|[sighs] Das Update hat nicht geklappt. Bitte versuch es später nochmal.
+30|Positioning, please wait|[curious] Moment mal... wo bin ich denn? Ich schaue mich kurz um.
+30|Positioning, please wait|[curious] Ich hole meine Landkarte raus. Kurz warten, ich finde mich gleich zurecht.
+31|Positioning failed, map invalid, starting a new cleanup|[confused] Häää? Hier sieht ja alles anders aus! Die Karte passt nicht. Ich fange eine neue Reinigung an.
+32|Environment changed, press the button to start a new cycle|[surprised] Huch! Hier hat jemand umgeräumt! Bitte drück meinen Knopf, dann starte ich neu.
+33|Visual navigation sensor error|[squinting] Ich seh nix! Alles verschwommen! Bitte putz meinen Kamera-Sensor und starte mich neu.
+34|Dustbin not installed|[gasps] Mein Staubbehälter ist weg! Wo soll ich denn meine Schätze sammeln? Bitte setz ihn ein.
+35|Main brush error|[groans] Meine Hauptbürste klemmt! Bitte schau nach und mach sie sauber. Bestimmt wieder Haare... [sighs]
+35|Main brush error|[groans] Meine Hauptbürste hat sich verheddert wie ein Tanzband! Bitte schau nach und mach sie sauber.
+36|Side brush error|Mein Seitenbesen dreht sich nicht richtig. Bitte schau nach und mach ihn sauber.
+37|Right wheel error|[whining] Aua, mein rechtes Rad! Bitte schau nach und mach es sauber.
+38|Left wheel error|[whining] Aua, mein linkes Rad! Bitte schau nach und mach es sauber.
+39|Clean the cliff sensor|Meine Treppen-Sensoren sind schmutzig. Bitte putz sie, damit ich nicht runterpurzle!
+40|Robot stuck|[shouting] Hilfe! Hilfe! Ich stecke fest! [whimpers] Bitte befreie mich und stell mich woanders hin.
+40|Robot stuck|[nervous giggle] Hoppla, mein Tanz ist hier zu Ende. Ich stecke fest! Bitte stell mich woanders hin.
+40|Robot stuck|[dramatic] Die Entdeckerin ist im Dschungel gefangen! Ich komme nicht weiter. Bitte befreie mich und stell mich woanders hin.
+40|Robot stuck|[whimpers] Oh nein, ich hänge fest! Holst du mich hier raus? Bitte stell mich woanders hin.
+40|Robot stuck|[sighs] Hmm, ich hab mich verheddert. Ich komme nicht vor und nicht zurück. Bitte befreie mich.
+40|Robot stuck|[pleading] Huhu, ich brauche Hilfe! Ich stecke fest. Bitte heb mich hoch und stell mich an eine freie Stelle.
+41|Wheels suspended (robot lifted up)|[gasps] Oh! Ich schwebe! [giggles] Wie eine Ballerina! Bitte stell mich wieder auf den Boden.
+41|Wheels suspended (robot lifted up)|[giggles] Hihi, das kitzelt! Bitte stell mich wieder runter!
+41|Wheels suspended (robot lifted up)|[excited] Juhuu, ich fliege! [laughs] Jetzt aber bitte wieder auf den Boden.
+41|Wheels suspended (robot lifted up)|[surprised] Huch! Wo ist denn der Boden hin? Bitte setz mich wieder ab.
+41|Wheels suspended (robot lifted up)|[playfully] Hebefigur! Wie beim Eiskunstlauf! [giggles] Und jetzt bitte wieder runter.
+41|Wheels suspended (robot lifted up)|[curious] Oh, von hier oben sieht alles ganz klein aus! Bitte stell mich wieder auf den Boden.
+41|Wheels suspended (robot lifted up)|[laughs] Hey, ich bin doch kein Kuscheltier zum Hochheben! Bitte setz mich wieder ab.
+41|Wheels suspended (robot lifted up)|[whispers] Psst, sind wir jetzt ein Geheimagenten-Team? [giggles] Bitte stell mich trotzdem wieder runter.
+41|Wheels suspended (robot lifted up)|[dramatic] Hilfe, ich werde entführt! [giggles] Nein, Spaß. Aber bitte stell mich wieder auf den Boden.
+41|Wheels suspended (robot lifted up)|[singing] Ich flieg, ich flieg, so hoch wie ein Ballon! [laughs] Bitte lass mich wieder landen.
+42|Check and clean the filter|[coughs] Hust, hust! Mein Filter braucht Pflege. Bitte prüf und reinige ihn.
+43|Bumper error|[dizzy] Aua, mein Stoßfänger hängt! Bitte tipp ihn sanft an, ob er zurückspringt.
+44|General error, see the manual|[sad] Oh je, ein Fehler. Bitte schau in die Anleitung oder frag einen Erwachsenen.
+45|I am here (locate robot)|[giggles] Huhu! Hier bin ich! Hast du mich gesucht?
+45|I am here (locate robot)|[singing] Tralalaaa, hier drüben! [giggles] Folg einfach meiner Stimme!
+45|I am here (locate robot)|[shouting cheerfully] Hallooo! Ich bin hier! [laughs] Ich hab Verstecken gespielt und gewonnen.
+45|I am here (locate robot)|[whispers] Psst, hier unten! [giggles] Ich bin's, die Kichersaugerin.
+45|I am here (locate robot)|[excited] Kuckuck! Hier bin ich! Ich hab gerade einen Schatz entdeckt.
+45|I am here (locate robot)|[playfully] Warm... wärmer... ganz heiß! [giggles] Hier bin ich!
+46|Robot and phone connected, return to the app|Roboter und Handy sind verbunden. Bitte zurück zur App und kurz warten.
+47|Start charging|[happy] Ladestation gefunden! Perfekte Landung! [giggles]
+47|Start charging|[happy sigh] Perfekt eingeparkt! Ich lade jetzt.
+47|Start charging|[proudly] Mit einer Drehung genau in die Station! Ich lade. [laughs]
+47|Start charging|[cheerfully] Zuhause! Ich lade jetzt meine Tanzbatterien.
+48|Low battery, returning to the dock|[tired] Akku schwach. Ich fahr heim zum Strom tanken.
+48|Low battery, returning to the dock|[tired] Mein Akku macht schlapp. Ich fahre heim und tanke Strom.
+48|Low battery, returning to the dock|[yawns] Puh, ich bin ganz schwach. Ab zur Ladestation!
+49|Strong magnetic field detected|[spooky] Uuuuh, hier ist ein starkes Magnetfeld! Bitte trag mich weg und starte mich neu.
+50|Charging error, clean the charging contacts|Ich krieg keinen Strom! Bitte putz meine Ladekontakte. [giggles] Aber vorsichtig, da bin ich kitzlig!
+51|Battery too hot or too cold|[nervous] Mein Akku ist zu heiß oder zu kalt! Bitte warte, bis er sich wieder wohlfühlt.
+52|Robot tilted|[wobbly] Huiii, ich stehe ganz schief! Bitte stell mich auf geraden Boden und starte mich neu.
+53|Inside a virtual no-go zone|[whispers] Ups, ich bin in einer Sperrzone! Bitte trag mich raus und starte mich neu.
+54|Positioning succeeded, resuming cleaning|[relieved] Ah, da bin ich ja! Ich putze weiter.
+54|Positioning succeeded, resuming cleaning|[relieved] Ah, ich weiß wieder, wo ich bin! Die Expedition geht weiter.
+55|Positioning succeeded, resuming return to dock|[relieved] Gefunden! Ich fahre weiter nach Hause.
+56|Start selected room cleaning|[excited] Zimmerreinigung! Dieses Zimmer wird meine Tanzfläche.
+56|Start selected room cleaning|[curious] Ein neues Zimmer zum Erforschen! Ich fange an.
+56|Start selected room cleaning|[playfully] Darf ich bitten? Dieses Zimmer ist jetzt dran! [giggles]
+56|Start selected room cleaning|[excited] Zimmerreinigung! Dieses Zimmer wird gleich blitzeblank.
+57|Start zoned cleaning|Bereichsreinigung! Ich putze genau diesen Fleck. Ehrenwort!
+58|Proceed with cleaning task|Ich mache mit der Reinigung weiter.
+59|Mopping completed, remove the water tank|[proudly] Wischen fertig! Bitte nimm den Wassertank bald raus.
+60|Optical flow sensor error|Mein Boden-Sensor ist schmutzig. Bitte wisch ihn sauber und starte mich neu.
+61|Start mopping|[happy] Ich wische jetzt! Rutsch, rutsch, wie auf dem Eis!
+62|Start remote control cleaning|[excited] Fernsteuerung! Du führst, ich tanze! [giggles]
+63|Water tank removed|Wassertank ist raus.
+64|Positioning failed, map invalid, returning to dock|[confused] Ich finde mich nicht zurecht. Die Karte passt nicht. Ich fahre zur Ladestation.
+65|Resume returning to the dock|Ich fahre weiter nach Hause.
+66|Filter worn out|[coughs] Mein Filter ist abgenutzt. Bitte tausch ihn bald aus.
+67|Side brush worn out|Mein Seitenbesen ist ganz zerzaust wie meine Frisur am Morgen. Bitte tausch ihn bald aus.
+68|Main brush worn out|Meine Hauptbürste ist abgenutzt. Bitte tausch sie bald aus.
+69|Cleanup path blocked|[frustrated] Hmpf! Hier geht's nicht weiter! Bitte stell mich woanders hin und starte mich neu.
+70|Remove and clean the mop pad|Bitte nimm das Wischtuch ab und wasch es. [disgusted] Iiih, ist das schmuddelig!
+71|Laser sensor error|[confused] Mein Laser spinnt! Bitte prüf und reinige den Laser-Sensor.
+72|Laser distance sensor cover jammed|Mein Laser-Hütchen klemmt! Bitte prüf, ob die Abdeckung vom Laser-Sensor festsitzt.
+73|Edge sensor error|Mein Kanten-Sensor hat ein Problem. Bitte prüf und reinige ihn.
+74|Clean the obstacle sensors|Bitte putz meine Hindernis-Sensoren. Sonst rumpel ich überall dagegen! [laughs]
+75|Filter may be wet or blocked|Mein Filter ist vielleicht nass oder verstopft. Bitte schau mal nach.
+76|Spot cleanup starting|Punktreinigung startet!
+77|Please start robot in a non-carpet area|Bitte starte mich nicht auf dem Teppich. Stell mich auf glatten Boden.
+78|Clean the 3D obstacle sensor|Bitte putz meinen 3D-Sensor vorne. Ich seh alles ganz verschwommen!
+79|3D obstacle sensor error|Mein 3D-Sensor hat einen Fehler. Bitte starte mich neu.
+80|3D obstacle sensor transmitter malfunction|Der Sender von meinem 3D-Sensor geht nicht. Bitte starte mich neu.
+81|Ultrasonic sensor error|Mein Ultraschall-Sensor hat einen Fehler. Bitte starte mich neu.
+82|Start mapping|[curious] Ich gehe auf Entdeckungsreise und male eine Schatzkarte!
+83|Proceed with mapping|Ich male weiter an meiner Karte.
+84|Mapping completed|[proudly] Karte fertig! Jetzt kenne ich jede Ecke und jedes Versteck!
+85|Positioning succeeded, proceeding with mapping|Gefunden! Ich male weiter an meiner Karte.
+86|Positioning failed, restarting mapping|[sighs] Ich hab mich verlaufen. Ich fange die Karte nochmal neu an.
+87|Low battery, returning to the dock|[yawns] Akku schwach. Ich fahre heim.
+88|Enter remote control mode|Fernsteuerung an. [excited] Du sitzt jetzt am Steuer!
+89|Resume recharging|Ich fahre weiter zur Ladestation.
+90|Proceed with cleaning task|Weiter geht's mit dem Putzen!
+91|Clean water tank not installed|Der Frischwassertank fehlt. Bitte setz ihn ein, dann mache ich weiter.
+92|Dirty water tank not installed|Der Schmutzwassertank fehlt. Bitte setz ihn ein, dann mache ich weiter.
+93|Not enough water in the clean water tank|[thirsty] Ich hab Duuurst! Bitte füll Wasser in den Frischwassertank.
+94|Dirty water tank full|[disgusted] Iiih, der Schmutzwassertank ist voll! Bitte ausleeren, dann mache ich weiter.
+95|Mop washboard not installed, cannot return to dock|Die Waschplatte fehlt. So komme ich nicht in die Station.
+96|Mop washboard overflowing|[gasps] Die Waschplatte läuft über! Bitte prüf, ob der Abfluss verstopft ist.
+97|Dust bag not installed|Der Staubbeutel fehlt! Bitte setz einen ein, sonst staubt's.
+98|Dust bag full|[groans] Puh, der Staubbeutel ist voll. Meine Schatzkiste platzt gleich! Bitte tausch ihn aus.
+98|Dust bag full|[giggles] So viele Schätze! Aber jetzt ist der Staubbeutel voll. Bitte tausch ihn aus.
+98|Dust bag full|[sighs] Der Staubbeutel ist voll bis oben hin. Bitte tausch ihn aus.
+99|Station cover not closed|Der Deckel der Station ist offen. Bitte mach ihn zu, sonst zieht's!
+100|Station air duct blocked|Der Saugkanal der Station ist verstopft. Bitte schau mal nach.
+101|Station cover open or dust bag missing|Deckel offen oder Staubbeutel weg! Bitte Deckel schließen oder Beutel einsetzen.
+102|Dust bag full or air duct blocked|[coughs] Staubbeutel voll oder Kanal verstopft! Bitte neuen Beutel rein oder den Kanal sauber machen.
+103|Mop washboard installed, resuming|Waschplatte ist drin. Weiter geht's!
+104|Mop washboard not installed properly|Die Waschplatte fehlt. Bitte einsetzen und auf beiden Seiten fest einrasten lassen.
+105|Start cleaning|[excited] Auf die Plätze, fertig, tanzen! Ich fange an zu saugen.
+106|Start cleaning the mop|Ich wasche jetzt meine Wischtücher. Schrubb, schrubb, schrubb!
+107|Start drying the mop|[excited] Ich föhne meine Wischtücher trocken. Wuiiiiii!
+108|Mop washboard water level abnormal|Mit dem Wasser in der Waschplatte stimmt was nicht. Bitte sauber machen, damit nichts verstopft.
+109|Dirty water tank problem|Mit dem Schmutzwassertank stimmt was nicht. Bitte prüfen und ausleeren.
+110|Start auto empty|[giggles] Jetzt wird meine Schatzkiste geleert! Wuuusch!
+110|Start auto empty|[laughs] Bauch leeren! Wuuusch! Das kitzelt!
+110|Start auto empty|[excited] Achtung, Staubwirbelsturm! Wuuuusch! [giggles]
+110|Start auto empty|[sighs] Tschüss, ihr Schätze! Ich hab euch gern gesammelt. Wuuusch!
+111|Mop pads off, install before resuming|Meine Wischpads fehlen. Bitte wieder anbringen, dann mache ich weiter.
+112|Place robot back onto the base|Bitte stell mich zurück auf die Station.
+113|Task completed, empty the waste tank|Fertig! Bitte leer bald den Schmutzwassertank.
+114|Mop pads installed|Wischpads sind dran!
+115|Mop pads removed|Wischpads sind ab.
+116|Child lock on|[mischievously] Kindersicherung an! Hihi, jetzt könnt ihr nicht mehr drücken.
+117|Child lock off|Kindersicherung aus. Die Knöpfe sind wieder frei.
+118|Buttons locked, hold the dock button to unlock|Knöpfe gesperrt. Halte den Haus-Knopf lange gedrückt, um sie zu entsperren.
+119|Buttons locked|[giggles] Knöpfe gesperrt! Nix da!
+120|Buttons unlocked|Knöpfe entsperrt.
+121|Robot and phone connected, return to the app|Roboter und Handy sind verbunden. Bitte zurück zur App und kurz warten.
+122|Continuous positioning, please wait|[curious] Ich suche immer noch, wo ich bin. Bitte warten...
+126|Start cleaning|[excited] Los geht's mit dem Saugen!
+126|Start cleaning|[cheerfully] Tanzfläche frei, ich sauge los!
+127|Start spot cleaning|Punktreinigung! Hier ist was!
+128|Start spot mopping|Punktwischen! Platsch!
+129|Start scheduled cleaning|Geplante Reinigung startet. Pünktlich wie immer!
+130|Start scheduled mopping|Geplantes Wischen startet. Pünktlich wie immer!
+131|Start spot cleaning|Punktreinigung!
+132|Start spot mopping|Punktwischen!
+133|Start selected room cleaning|Zimmerreinigung startet!
+134|Start selected room mopping|Zimmerwischen startet!
+135|Start zoned cleaning|Bereichsreinigung startet!
+136|Start zoned mopping|Bereichswischen startet!
+137|Resume cleaning|Weiter mit dem Saugen!
+138|Resume mopping|Weiter mit dem Wischen!
+139|Resume returning to the base for self-cleaning|Ich fahre weiter zur Station und wasche meine Wischtücher.
+140|New environment detected, returning to the base|[surprised] Huch, alles neu hier! Ich fahre zurück zur Station.
+141|Mop pad error|Mit meinem Wischtuch stimmt was nicht. Bitte prüf und reinige es.
+142|Mop pad worn out|Mein Wischtuch ist abgenutzt. Bitte bald austauschen.
+143|Cleaning completed|[cheering] Reinigung fertig! Alles blitzeblank!
+143|Cleaning completed|[proudly] Reinigung fertig! Und jetzt eine Verbeugung! [giggles]
+143|Cleaning completed|[singing] Fertig, fertig, alles sauber! Tralala!
+144|Mopping completed|[cheering] Wischen fertig! Alles glänzt!
+145|Positioning succeeded, resume cleaning|Gefunden! Ich sauge weiter.
+146|Positioning succeeded, resume mopping|Gefunden! Ich wische weiter.
+148|Return to the base for self-cleaning|Ich fahre zur Station und wasche meine Wischtücher.
+149|Cannot reach the area, clear obstacles|[frustrated] Da komme ich nicht hin! Bitte räum die Hindernisse aus dem Weg.
+150|Cannot reach the area, delete no-go zones|Da komme ich nicht hin! Bitte lösch die Sperrzonen auf dem Weg.
+151|Path blocked, clear obstacles around the robot|Der Weg ist versperrt! Bitte räum um mich herum auf.
+152|Path blocked, delete no-go zones or move the robot|Der Weg ist versperrt! Bitte lösch die Sperrzonen oder trag mich hier raus.
+153|Robot inside a no-go zone|[whispers] Ups, ich stehe in einer Sperrzone! Bitte trag mich raus.
+154|Operated too frequently|[annoyed] Nicht so schnell! Ich komme ja gar nicht hinterher. Bitte versuch es gleich nochmal.
+155|Returning to the charging and mop cleaning dock|Ich fahre zurück zur Lade- und Waschstation.
+156|Mop pad tray removed|Die Wischtuch-Halterung ist ab.
+157|Already at the dock|[proudly] Ich bin doch schon an der Station! [giggles]
+200|Shutdown sound|[yawns] Gute Nacht... ich träume vom Tanzen.
+200|Shutdown sound|[sleepy] Ich mach jetzt die Äuglein zu. Tschüss und bis bald!
+200|Shutdown sound|[whispers] Gute Nacht... die Musik ist aus. [giggles softly] Bis morgen!
+200|Shutdown sound|[sleepy] Ich lege meine Schätze unters Kissen und schlafe ein. Gute Nacht!
+200|Shutdown sound|[humming softly] Schlaf, Kindlein, schlaf... [yawns] Gute Nacht!

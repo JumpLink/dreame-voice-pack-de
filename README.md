@@ -8,8 +8,15 @@ er auch, welche.
 Die Stimme ist eine eigene Comic-Stimme, erstellt und gesprochen mit
 [ElevenLabs](https://elevenlabs.io) (Modell v4 mit Audio-Tags wie `[giggles]` oder `[snores]`).
 
-Für die häufigsten Anlässe (Start, fertig, hochgehoben, steckt fest, laden …) gibt es je drei
-verschiedene Sprüche. Damit sie abwechseln, braucht es ein kleines Skript auf dem Roboter, siehe
+Es gibt zwei Stimmen mit eigenem Charakter:
+
+| Paket | Charakter | Ordner | Language Code |
+|---|---|---|---|
+| **Kichersauger** | verfressener Tollpatsch: Hunger auf Krümel, Höhenangst, schnarcht und rülpst | Repo-Wurzel | `KICHER` |
+| **Kichersaugerin** | tanzende Entdeckerin: der Boden ist ihre Tanzfläche, Flusen sind Schätze, hochgehoben fühlt sie sich wie eine Ballerina | [`kichersaugerin/`](kichersaugerin) | `KICHERIN` |
+
+Für die häufigsten Anlässe (Start, fertig, hochgehoben, steckt fest, laden …) gibt es mehrere
+verschiedene Sprüche, beim Kichersauger je drei, bei der Kichersaugerin bis zu zehn. Damit sie abwechseln, braucht es ein kleines Skript auf dem Roboter, siehe
 [Abwechslung](#abwechslung). Ohne das Skript spricht er immer den ersten Spruch.
 
 Getestet mit dem **Dreame Z10 Pro**. Andere Dreame-Modelle nutzen dieselben Dateinummern
@@ -26,6 +33,12 @@ enthalten.
    - **File size:** der Inhalt von [`SIZE.txt`](SIZE.txt) (Bytes)
 3. **Set Voice Pack** klicken.
 
+Für die **Kichersaugerin** dasselbe mit den Dateien aus `kichersaugerin/`:
+
+- **URL:** `https://github.com/JumpLink/dreame-voice-pack-de/raw/main/kichersaugerin/voice.tar.gz`
+- **Language Code:** `KICHERIN`
+- **Hash:** [`kichersaugerin/HASH.txt`](kichersaugerin/HASH.txt), **File size:** [`kichersaugerin/SIZE.txt`](kichersaugerin/SIZE.txt)
+
 Bleibt der Ordner `/data/personalized_voice/KICHER/` auf dem Roboter leer, die Dateien von Hand
 kopieren:
 
@@ -37,10 +50,10 @@ scp ogg/*.ogg root@<roboter>:/data/personalized_voice/KICHER/
 
 Die Firmware spielt immer `<nummer>.ogg`. Bei Anlässen mit mehreren Sprüchen liegen zusätzlich
 `<nummer>-1.ogg`, `<nummer>-2.ogg` und `<nummer>-3.ogg` im Paket.
-[`robot/kichersauger-shuffle.sh`](robot/kichersauger-shuffle.sh) lässt `<nummer>.ogg` alle fünf
-Minuten auf eine zufällige Variante zeigen, aber nur, solange der Roboter unterwegs ist (Valetudo
-meldet `cleaning`, `returning`, `moving` oder `manual_control`). In der Station bleibt alles, wie es
-ist. Das Skript tauscht nur einen Symlink und schreibt dabei so gut wie nichts auf den Flash.
+[`robot/kichersauger-shuffle.sh`](robot/kichersauger-shuffle.sh) lässt `<nummer>.ogg` auf eine
+zufällige Variante zeigen: bei jedem Statuswechsel (Start, Pause, Heimfahrt, Andocken), damit die
+nächste Ansage eine andere ist, und jede Minute, solange der Roboter unterwegs ist (Valetudo meldet
+`cleaning`, `returning`, `moving` oder `manual_control`). In der Station bleibt alles, wie es ist. Das Skript tauscht nur einen Symlink und schreibt dabei so gut wie nichts auf den Flash.
 
 Einrichten per SSH (Root-Zugang wie beim Rooten):
 
@@ -64,7 +77,8 @@ ssh-copy-id root@<roboter>
 ssh root@<roboter> 'tail -n 1 /tmp/.ssh/authorized_keys >> /mnt/misc/authorized_keys'
 ```
 
-Anderer Sprachcode oder anderer Takt: `kichersauger-shuffle.sh /data/personalized_voice/<CODE> <sekunden>`.
+Anderer Sprachcode oder anderer Takt: `kichersauger-shuffle.sh /data/personalized_voice/<CODE> <sekunden>`,
+für die Kichersaugerin also `/data/kichersauger-shuffle.sh /data/personalized_voice/KICHERIN`.
 
 ## Was er sagt
 
@@ -90,6 +104,7 @@ export ELEVENLABS_VOICE_ID=...     # deine Stimme
 scripts/generate.sh                # erzeugt jede fehlende Datei in audio/
 scripts/generate.sh 41 7-3         # bestimmte Ansagen neu erzeugen
 scripts/build.sh                   # ogg/, voice.tar.gz, HASH.txt, SIZE.txt
+PACK=kichersaugerin scripts/build.sh   # dasselbe für die Kichersaugerin
 ```
 
 Eine Zeile in `sayings.txt` mit schon vorhandener Nummer ist eine weitere Variante
