@@ -126,10 +126,27 @@ beaufsichtigt und die Hardware bedient:
   Linux über FEL/FES wieder auf die Werksfirmware kam, mit den kleinen Werkzeugen in
   [tools/fes](tools/fes).
 
+## Schnellstart-Anleitung für Valetudo
+
+Der gedruckte Quick Start Guide von Dreame schickt einen in die Mi-Home-App. In
+[schnellstart/](schnellstart) liegt eine deutsche Fassung für einen Z10 Pro mit Valetudo, mit den
+Abbildungen des Originals:
+
+- [karten.pdf](schnellstart/karten.pdf): zwei Karten im Format des Originals (Aufbauen, WLAN und
+  Reinigung).
+- [faltkarte-a4.pdf](schnellstart/faltkarte-a4.pdf): ein A4-Blatt zum Falten. Außen stehen die
+  beiden Karten, innen kommen Valetudo im Alltag, Pflege und Hilfe bei Problemen dazu. Beidseitig
+  drucken (an der langen Kante wenden), in Originalgröße, dann quer in der Mitte falten.
+
+Die Texte stehen in `schnellstart/src/*.html`, `schnellstart/build.sh` macht daraus die PDFs (braucht
+Google Chrome). Die Anleitung stellt die Kichersaugerin vor; für den Kichersauger den Kasten auf der
+zweiten Karte anpassen.
+
 ## Lizenz
 
 Skripte, Werkzeuge und Notizen: [MIT](LICENSE). Texte und Audiodateien: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de),
-Pascal Garber.
+Pascal Garber. Ausgenommen sind die Abbildungen in `schnellstart/src/*.png`: Sie stammen aus dem
+Dreame Quick Start Guide und gehören Dreame.
 
 Danke an [Findus23/voice_pack_dreame](https://github.com/Findus23/voice_pack_dreame) und
 [ccoors/dreame_voice_packs](https://github.com/ccoors/dreame_voice_packs) für die Liste der

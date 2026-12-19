@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Dreame Z10 Pro – Schnellstart mit Valetudo</title>
+<style>
+@page { size: 208mm 138mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --blue: #1b8fd8; --ink: #2b2b2b; }
+body { font-family: "Open Sans", sans-serif; color: var(--ink); font-size: 7.3pt; line-height: 1.38; }
+.page { width: 208mm; height: 138mm; padding: 6mm 8mm 5mm; position: relative; page-break-after: always; overflow: hidden; }
+.page:last-child { page-break-after: auto; }
+header { display: flex; align-items: baseline; gap: 3mm; border-bottom: 0.3mm solid #444; padding-bottom: 2mm; margin-bottom: 3.5mm; }
+header .brand { font-size: 20pt; font-weight: 700; letter-spacing: -0.3pt; }
+header .bar { font-size: 18pt; font-weight: 300; color: #666; }
+header .title { font-size: 16pt; font-weight: 700; }
+header .sub { margin-left: auto; font-size: 8pt; color: var(--blue); font-weight: 600; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 7mm; height: calc(100% - 17mm); }
+h2 { color: var(--blue); font-size: 11.5pt; font-weight: 600; line-height: 1.2; display: flex; gap: 2mm; align-items: flex-start; margin-bottom: 1.5mm; }
+h2 .n { flex: none; width: 5.6mm; height: 5.6mm; border-radius: 50%; background: var(--blue); color: #fff; font-size: 9.5pt; display: inline-flex; align-items: center; justify-content: center; margin-top: 0.2mm; }
+h3 { font-size: 8pt; font-weight: 700; margin: 2mm 0 0.6mm; }
+.ind { padding-left: 7.6mm; }
+p + p { margin-top: 1mm; }
+img { display: block; }
+.fig { position: relative; }
+.lbl { position: absolute; font-size: 6.2pt; font-weight: 300; line-height: 1.25; color: #333; }
+.note { margin-top: 1.5mm; font-size: 6.6pt; }
+.note b { display: block; font-size: 7pt; }
+.note li { margin-left: 3mm; }
+.box { border: 0.3mm solid var(--blue); border-radius: 2mm; padding: 1.5mm 2.2mm; margin-top: 2mm; font-size: 6.8pt; }
+.box b { color: var(--blue); }
+code, .url { font-family: "Open Sans", sans-serif; font-weight: 700; color: var(--blue); }
+.qrrow { display: flex; gap: 3mm; align-items: center; }
+.qrrow img { width: 17mm; height: 17mm; flex: none; border: 0.3mm solid #444; border-radius: 1.5mm; padding: 0.8mm; }
+footer { position: absolute; left: 8mm; right: 8mm; bottom: 3mm; font-size: 5.2pt; color: #888; }
+</style>
+</head>
+<body>
+
+<!-- Seite 1: Aufbauen -->
+<section class="page">
+  <header>
+    <span class="brand">Dreame Z10 Pro</span><span class="bar">|</span><span class="title">Schnellstart</span>
+    <span class="sub">mit Valetudo · ohne Cloud</span>
+  </header>
+  <div class="cols">
+    <div>
+      <h2><span class="n">1</span>Seitenbürste montieren</h2>
+      <p class="ind">Roboter umdrehen und die Seitenbürste auf den Stift drücken, bis sie hörbar einrastet.</p>
+      <div class="fig" style="width: 86mm; margin: 8mm auto 0;">
+        <img src="buerste.png" style="width: 100%;">
+        <span class="lbl" style="left: 3.6%; top: 15.4%; font-size: 7.4pt; font-weight: 400;">Klick</span>
+      </div>
+    </div>
+    <div>
+      <h2><span class="n">2</span>Station anschließen und laden</h2>
+      <p class="ind">Die Absaugstation auf ebenem Boden an die Wand stellen und an eine Steckdose anschließen.
+        Den Roboter auf die Station setzen: Er schaltet sich selbst ein und lädt. Vor der ersten
+        Reinigung am besten ganz aufladen.</p>
+      <div class="fig" style="width: 84mm; margin: 7.5mm 0 0 3mm;">
+        <img src="station.png" style="width: 100%;">
+        <span class="lbl" style="left: 6%; top: -9%;">Station dort aufstellen,<br>wo das WLAN gut ist</span>
+        <span class="lbl" style="left: 78.5%; top: 80.5%;">Netzkabel im<br>Kabelfach verstauen</span>
+      </div>
+      <div class="note">
+        <b>Hinweis:</b>
+        <ul>
+          <li>1,5 m vor der Station und 0,5 m zu beiden Seiten frei halten.</li>
+          <li>Nichts vor die Station stellen, was ihr Signal verdeckt.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <footer>Abbildungen aus dem Dreame Quick Start Guide. Texte angepasst für Valetudo (valetudo.cloud).</footer>
+</section>
+
+<!-- Seite 2: Verbinden und loslegen -->
+<section class="page">
+  <header>
+    <span class="brand">Dreame Z10 Pro</span><span class="bar">|</span><span class="title">Schnellstart</span>
+    <span class="sub">mit Valetudo · ohne Cloud</span>
+  </header>
+  <div class="cols">
+    <div>
+      <h2><span class="n">3</span>Mit dem WLAN verbinden</h2>
+      <div class="ind">
+        <p>Dieser Roboter läuft mit <b>Valetudo</b> statt mit der Hersteller-Cloud. Eine App
+          (Mi Home, Xiaomi Home, Dreame) brauchst du nicht, nur den Browser am Handy.</p>
+
+        <h3>1. Einrichtungsmodus starten</h3>
+        <p>Die beiden äußeren Tasten am Roboter gleichzeitig gedrückt halten, bis er spricht.
+          Er öffnet dann ein eigenes WLAN.</p>
+
+        <h3>2. Handy mit dem Roboter verbinden</h3>
+        <p>Am Handy das offene WLAN des Roboters wählen (mit „dreame“ im Namen, ohne Passwort).</p>
+
+        <h3>3. WLAN in Valetudo eintragen</h3>
+        <div class="qrrow">
+          <p>Im Browser <span class="url">http://192.168.5.1</span> öffnen oder den QR-Code scannen.
+            Dann im Menü <b>☰ → Connectivity → Wi-Fi Connectivity</b> Name und Passwort des
+            eigenen WLANs eintragen und speichern. Nur 2,4-GHz-WLAN geht.</p>
+          <img src="qr.svg" alt="QR-Code http://192.168.5.1">
+        </div>
+
+        <h3>4. Roboter im Heimnetz wiederfinden</h3>
+        <p>Der Roboter verbindet sich mit deinem WLAN und bekommt dort eine neue Adresse. Sie steht
+          in der Geräteliste des Routers (FRITZ!Box: <i>Heimnetz → Netzwerk</i>). Die Adresse im
+          Browser öffnen und als Lesezeichen speichern. Am besten im Router fest reservieren.</p>
+      </div>
+      <div class="note ind">
+        <b>Hinweis:</b>
+        Valetudo hat kein Passwort: Wer in deinem WLAN ist, kann den Roboter steuern. Ins normale
+        Heim-WLAN damit, nicht ins Gäste-WLAN.
+      </div>
+    </div>
+    <div>
+      <h2><span class="n">4</span>Reinigung starten</h2>
+      <div style="display: grid; grid-template-columns: 1fr 37mm; gap: 3mm; align-items: center;" class="ind">
+        <div>
+          <p>Die Ein/Aus-Taste am Roboter kurz drücken, oder in Valetudo auf der Startseite auf
+            <b>Start</b> tippen. Die Taste mit dem Haus schickt ihn zurück zur Station.</p>
+          <p>Karte, einzelne Räume, Sperrzonen und Zeitpläne stellst du in Valetudo ein.</p>
+        </div>
+        <img src="start.png" style="width: 37mm;">
+      </div>
+
+      <h2 style="margin-top: 5mm;">Die Absaugstation</h2>
+      <p>Nach dem Putzen fährt der Roboter von selbst zur Station, lädt dort und wird abgesaugt.
+        Ist der Staubbeutel voll, sagt er Bescheid. Ob und wann abgesaugt wird, lässt sich in
+        Valetudo einstellen.</p>
+      <p>Ersatzbeutel: die 2,5-Liter-Beutel der Dreame-D10-Plus-Reihe (nicht die 3-Liter-Beutel
+        „Gen 2“).</p>
+
+      <div class="box">
+        <b>Sie spricht Deutsch.</b> Die Stimme heißt <b>Kichersaugerin</b>: eine tanzende
+        Entdeckerin, für die jeder Fussel ein Schatz ist. Bei Fehlern sagt sie, was los ist und
+        was zu tun ist. Und wer sie hochhebt, hört jedes Mal etwas anderes.
+      </div>
+    </div>
+  </div>
+  <footer>Abbildungen aus dem Dreame Quick Start Guide. Texte angepasst für Valetudo (valetudo.cloud).</footer>
+</section>
+
+</body>
+</html>

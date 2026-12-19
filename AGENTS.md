@@ -19,6 +19,9 @@ addresses, no API keys, nothing about the household.
   (voice "Dreame Z10 Pro Female", language code `KICHERIN`), same layout, built with
   `PACK=kichersaugerin scripts/build.sh`. Both are funny and giggly but differ in character
   (clumsy glutton vs. dancing explorer); keep their lines distinct, not copies.
+- `schnellstart/` is a German Valetudo quick start guide for the Z10 Pro: edit `src/*.html`, then
+  run `schnellstart/build.sh` and commit the PDFs and `src/faltkarte.html` with it. The PNGs are
+  Dreame's illustrations, not ours to relicense. Wi-Fi setup always points to `192.168.5.1`.
 - `docs/` and `tools/fes/` hold the Z10 Pro rooting and FEL/FES recovery notes, in English. They are
   field reports: state what was measured and mark assumptions. Never add a serial number, MAC, key,
   Wi-Fi name, build-job ID, backup content or an unredacted UART log, and do not link or ship
