@@ -7,6 +7,12 @@ do not replace it: read that page first, and where the two differ, the page wins
 One of the two installs went wrong and left the robot unbootable. What broke and how it came back is
 in [recovery-fel-fes.md](recovery-fel-fes.md).
 
+**Who did what.** I rooted the first unit by hand, following the Valetudo guide. For the second unit
+I had an AI coding agent (Claude) do the install: it wrote and ran the install script, and that
+script did not check that `patchBL` ran. The agent also did the recovery and wrote these notes and
+the tools in [`tools/fes`](../tools/fes). I supervised and handled the hardware (UART, USB stick,
+FEL mode).
+
 ## Wiring
 
 - Use the **SoC Breakout** column of the breakout board (`BSel RX TX GND ID D+ D- VBUS`), not the
@@ -71,8 +77,9 @@ off its own network for the critical part. The stick that opens the root shell w
 unpatched stock U-Boot then rejects the unsigned rootfs (`sunxi verify rootfs fail, reboot`) and the
 robot no longer boots.
 
-That is how our first install failed: the files had been copied one by one over HTTP instead of
-being extracted from the tarball on the robot, so the execute bits were gone.
+That is how the first install on the second unit failed: the agent's script copied the files one by
+one over HTTP instead of extracting the tarball on the robot, so the execute bits were gone, and it
+never looked for the `patchBL:` lines.
 
 - Extract the tarball **on the robot** with `tar -xzf`. Do not copy the files individually.
 - Before `Start installation`, the log must show the `patchBL:` lines:

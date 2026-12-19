@@ -4,6 +4,11 @@ How a Z10 Pro with an erased NAND came back to stock firmware, using three small
 host and no vendor flashing suite. Everything here was measured on one unit; treat it as a field
 report, not as a guide that is safe for other models.
 
+**Who did what.** An AI coding agent (Claude) did this recovery, including the OpenixCLI run that
+erased the chip, and wrote these notes and the programs in [`tools/fes`](../tools/fes). I
+supervised and handled the hardware (UART, USB, FEL mode). See also
+[rooting-z10-pro.md](rooting-z10-pro.md#rooting-a-dreame-z10-pro-p2028-field-notes).
+
 **Use only files of the exact model.** A factory image of another robot will not do, and the
 calibration and identity partitions (`private`, `misc`) belong to one robot only.
 
