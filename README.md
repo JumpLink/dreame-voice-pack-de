@@ -108,7 +108,7 @@ PACK=kichersaugerin scripts/build.sh   # dasselbe für die Kichersaugerin
 ```
 
 Eine Zeile in `sayings.txt` mit schon vorhandener Nummer ist eine weitere Variante
-(`audio/<id>-2.mp3`, `audio/<id>-3.mp3` …). Die 228 Texte des Kichersaugers sind zusammen rund 14.000 Zeichen.
+(`audio/<id>-2.mp3`, `audio/<id>-3.mp3` …). Die 228 Texte des Kichersaugers sind zusammen rund 15.000 Zeichen.
 
 ## Roboter rooten und retten
 
